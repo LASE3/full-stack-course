@@ -51,7 +51,8 @@ div {
 
 div input[type="text"],
 div input[type="email"],
-div input[type="password"] {
+div input[type="password"],
+div input[type="tel"] {
     display: block;
     width: 100%;
     padding: 5px;

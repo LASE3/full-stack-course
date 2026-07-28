@@ -24,6 +24,10 @@
                 <input type="email" id="email" name="email" placeholder="Enter your email" required pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" title="Please enter a valid email address">
                 <label for="password">Password:</label>
                 <input type="password" id="password" name="password" placeholder="Create a password" required pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" title="Must contain at least one number and one uppercase and lowercase letter, and at least 8 or more characters">
+                <label for="Phone Number" id="Phone Number">Phone Number:</label>
+                <input type="tel" id="Phone Number" name="Phone Number" placeholder="Enter your phone number" required pattern="07[789][0-9]{10}" title="Please enter a valid 10-digit phone number">
+                <label for="National" id="National">National ID:</label>
+                <input type="text" id="National" name="National" placeholder="Enter your National ID" required pattern="[0-9]{8}" title="Please enter a valid 8-digit National ID">
                 <input type="submit" value="Submit" class="btn btn-primary">
                 <input type="reset" value="Cancel" class="btn btn-primary"><br>
                 <label for="checkbox">Remember me</label>
