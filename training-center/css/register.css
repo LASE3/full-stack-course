@@ -1,0 +1,151 @@
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background-color: #FAF9F6;
+    color: #333;
+    line-height: 1.6;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+header {
+    background-color: #DAD4D2;
+    padding: 15px 30px;
+}
+
+.header-container {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    width: 100%;
+}
+
+.header-center {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.header-center h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #000000;
+    white-space: nowrap;
+}
+
+.header-right {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.profile-image img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 2px solid #584D48;
+    object-fit: cover;
+    transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+}
+
+.profile-image img:hover {
+    transform: scale(1.1);
+    opacity: 0.8;
+}
+
+.list-style {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.list-style-item a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #fdfdfd;
+    color: #000000;
+    text-decoration: none;
+    border-radius: 5px;
+    border: 1px solid #000000;
+    font-weight: 500;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.list-style-item a:hover {
+    background-color: #c0c0c0;
+    color: #fdfdfd;
+}
+
+.form-container {
+    text-align: center;
+    width: 100%;
+    max-width: 350px;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #DAD4D2;
+    border-radius: 30px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ddd;
+}
+
+div input[type="text"],
+div input[type="email"],
+div input[type="password"],
+div input[type="tel"] {
+    display: block;
+    width: 100%;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 30px;
+    text-align: center;
+}
+
+div input[type="submit"],
+div input[type="reset"] {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 30px;
+    background-color: #584D48;
+    color: white;
+    cursor: pointer;
+    text-align: center;
+}
+
+input::focus {
+    outline: none;
+    border: 1px solid #5b7bb2;
+}
+
+input[type="submit"]:hover {
+    opacity: 0.9;
+    cursor: pointer;
+}
+
+input[type="reset"]:hover {
+    opacity: 0.9;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    padding: 15px 0;
+    width: 100%;
+    background-color: #DAD4D2;
+    border-top: 1px solid #ddd;
+}
