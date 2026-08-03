@@ -74,13 +74,13 @@ header {
     color: #000000;
     text-decoration: none;
     border-radius: 5px;
-    border: 1px solid #000000;
+    border: 1px solid #ffffff;
     font-weight: 500;
     transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .list-style-item a:hover {
-    background-color: #c0c0c0;
+    background-color: #011142;
     color: #fdfdfd;
 }
 
