@@ -128,21 +128,28 @@ main {
 }
 
 .form-container input[type="text"],
-.form-container div input[type="email"],
-.form-container div input[type="password"],
-.form-container div input[type="tel"]و div input[type="number"],
-.form-container div input[type="date"],
+.form-container input[type="email"],
+.form-container input[type="password"],
+.form-container input[type="tel"],
+.form-container input[type="number"],
+.form-container input[type="date"],
 .form-container select,
-.form-container div textarea {
+.form-container textarea {
     width: 100%;
     padding: 10px 12px;
-    border: 2px solid #000000;
-    border-radius: 8px;
+    border: 1.5px solid #c9cede;
+    border-radius: 10px;
     background-color: #ffffff;
+    color: #333;
     font-family: inherit;
     font-size: 0.9rem;
     box-sizing: border-box;
-    transition: border-color 0.2s;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-container input::placeholder,
+.form-container textarea::placeholder {
+    color: #9aa0b0;
 }
 
 .form-container input:focus,
@@ -150,10 +157,16 @@ main {
 .form-container textarea:focus {
     outline: none;
     border-color: #011142;
+    box-shadow: 0 0 0 3px rgba(1, 17, 66, 0.12);
+}
+
+.form-container select {
+    cursor: pointer;
 }
 
 .form-container textarea {
     resize: vertical;
+    min-height: 70px;
 }
 
 .options-inline {
@@ -172,10 +185,39 @@ main {
     font-size: 0.9rem;
     cursor: pointer;
     margin-bottom: 0;
+    color: #333;
+}
+
+/* Radios and checkboxes now pick up the site's navy accent instead of the
+   default browser blue, and are sized to match the rest of the form. */
+.form-container input[type="radio"],
+.form-container input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #011142;
+    cursor: pointer;
 }
 
 .file-input {
     font-size: 0.85rem;
+    padding: 8px 0;
+}
+
+.file-input::file-selector-button {
+    padding: 8px 16px;
+    margin-right: 12px;
+    border: 1.5px solid #011142;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #011142;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.file-input::file-selector-button:hover {
+    background-color: #011142;
+    color: #ffffff;
 }
 
 .button-group {
@@ -196,13 +238,14 @@ main {
 .radio-group label,
 .checkbox-group label {
     display: flex;
+    align-items: center;
+    gap: 6px;
     font-weight: normal;
 }
 
 .btn-submit,
 .btn-reset {
     padding: 10px 28px;
-    border: none;
     border-radius: 20px;
     background-color: #ffffff;
     border: 2px solid #011142;
@@ -210,27 +253,25 @@ main {
     font-size: 0.95rem;
     font-weight: 600;
     cursor: pointer;
-    transition: opacity 0.2s ease, transform 0.1s ease;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.1s ease;
 }
 
-.btn-submit:hover,
+.btn-submit {
+    background-color: #011142;
+    color: #ffffff;
+}
+
+.btn-submit:hover {
+    background-color: #1a2c66;
+}
+
 .btn-reset:hover {
-    opacity: 0.9;
+    background-color: #f0f1f5;
 }
 
-input::focus {
-    outline: none;
-    border: 1px solid #5b7bb2;
-}
-
-input[type="submit"]:hover {
-    opacity: 0.9;
-    cursor: pointer;
-}
-
-input[type="reset"]:hover {
-    opacity: 0.9;
-    cursor: pointer;
+.btn-submit:active,
+.btn-reset:active {
+    transform: scale(0.97);
 }
 
 footer {
