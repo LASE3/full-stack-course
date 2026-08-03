@@ -70,7 +70,7 @@ header {
 .list-style-item a {
     display: inline-block;
     padding: 10px 20px;
-    background-color: #fdfdfd;
+    background-color: #ffffff;
     color: #000000;
     text-decoration: none;
     border-radius: 5px;
@@ -80,7 +80,7 @@ header {
 }
 
 .list-style-item a:hover {
-    background-color: #c0c0c0;
+    background-color: #011142;
     color: #fdfdfd;
 }
 
@@ -93,6 +93,121 @@ main {
     padding: 20px;
 }
 
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    max-width: 1100px;
+    width: 100%;
+}
+
+.hero-content div:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    border-radius: 12px;
+    border: 2px solid #011142;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    padding: 24px;
+}
+
+.schedule-table {
+    width: 100%;
+    border-radius: collapse;
+    font-family: Arial, sans-serif;
+    font-size: 0.9rem;
+    text-align: left;
+    border-collapse: collapse;
+    margin-bottom: 5px;
+}
+
+.schedule-table caption h3 {
+    margin-bottom: 15px;
+    color: #011142;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.schedule-table th {
+    background-color: #011142;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 10px 12px;
+    white-space: nowrap;
+}
+
+.schedule-table th:first-child {
+    border-top-left-radius: 6px;
+}
+
+.schedule-table th:last-child {
+    border-top-right-radius: 6px;
+}
+
+.schedule-table td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #334155;
+    vertical-align: middle;
+}
+
+.schedule-table tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+.schedule-table tbody tr:hover {
+    background-color: #f1f5f9;
+}
+
+.badge {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.badge.available {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.badge.unavailable {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+.cta-button-container {
+    margin-top: 25px;
+    text-align: center;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 10px 24px;
+    background-color: #ffffff !important;
+    color: #011142 !important;
+    text-decoration: none;
+    border: 1.5px solid #000000;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: all 0.2s ease-in-out;
+}
+
+.cta-button:hover {
+    background-color: #011142 !important;
+    color: #ffffff !important;
+}
 
 footer {
     text-align: center;

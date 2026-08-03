@@ -30,44 +30,134 @@
                 </div>
                 <div class="header-right">
                     <div class="profile-image">
-                        <img src="C:\Users\nijim\Desktop\full-stack-course\training-center\images\profile_image.jpg"
+                        <img src="C:\Users\nijim\Desktop\full-stack-course\training-center\images\profile_image_2.jpg"
                              alt="Profile">
                     </div>
                 </div>
             </div>
         </header>
         <main>
-            <p>Fill out the necessary information to continue.</p>
             <div class="form-container">
-                <form action="Register" method="POST">
-                    <label for="Firstname">Name:</label>
-                    <input type="text" id="Firstname" name="Firstname" placeholder="Enter your first name" required>
-                    <label for="LastName" id="LastName">Last Name:</label>
-                    <input type="text" id="LastName" name="LastName" placeholder="Enter your last name" required>
-                    <label for="email">Email:</label>
-                    <input type="email" id="email" name="email" placeholder="Enter your email" required
-                           pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" title="Please enter a valid email address">
-                    <label for="password">Password:</label>
-                    <input type="password" id="password" name="password" placeholder="Create a password" required
-                           pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
-                           title="Must contain at least one number and one uppercase and lowercase letter, and at least 8 or more characters">
-                    <label for="Phone Number" id="Phone Number">Phone Number:</label>
-                    <input type="tel" id="Phone Number" name="Phone Number" placeholder="Enter your phone number"
-                           required
-                           pattern="07[789][0-9]{10}" title="Please enter a valid 10-digit phone number">
-                    <label for="National" id="National">National ID:</label>
-                    <input type="text" id="National" name="National" placeholder="Enter your National ID" required
-                           pattern="[0-9]{10}" title="Please enter a valid 10-digit National ID">
-                    <input type="submit" value="Submit" class="btn btn-primary">
-                    <input type="reset" value="Cancel" class="btn btn-primary">
-                    <br>
-                    <label for="checkbox">Remember me</label>
-                    <input type="checkbox" id="checkbox" name="checkbox">
+                <form action="Register" method="POST" enctype="multipart/form-data">
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required
+                               pattern="07[789][0-9]{10}" title="Please enter a valid 10-digit phone number">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required
+                                   pattern="[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$"
+                                   title="Please enter a valid email address (e.g. user@example.com)">
+                        </div>
+                        <div class="form-group">
+                            <label for="age">Age</label>
+                            <input type="number" id="age" name="age" min="13" max="60" placeholder="Age" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" name="password" placeholder="Create a password"
+                                   required pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+                                   title="Must contain at least one number and one uppercase and lowercase letter, and at least 8 or more characters">
+                        </div>
+                        <div class="form-group">
+                            <label for="dob">Date of Birth</label>
+                            <input type="date" id="dob" name="dob" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="course">Select Course</label>
+                        <select id="course" name="course" required>
+                            <option value="" disabled selected>-- Choose a course --</option>
+                            <option value="html">HTML</option>
+                            <option value="css">CSS</option>
+                            <option value="js">JavaScript</option>
+                            <option value="asp">ASP.NET</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Gender</label>
+                        <div class="options-inline">
+                            <label>
+                                <input type="radio" name="gender" value="male" required>
+                                Male
+                            </label>
+                            <label>
+                                <input type="radio" name="gender" value="female">
+                                Female
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Current Skills:</label>
+                        <input type="checkbox" id="skill-html" name="skills[]" value="HTML">
+                        <label for="skill-html">HTML</label>
+
+                        <input type="checkbox" id="skill-css" name="skills[]" value="CSS">
+                        <label for="skill-css">CSS</label>
+
+                        <input type="checkbox" id="skill-js" name="skills[]" value="JavaScript">
+                        <label for="skill-js">JavaScript</label>
+
+                        <input type="checkbox" id="skill-asp" name="skills[]" value="ASP .NET">
+                        <label for="skill-asp">ASP .NET</label>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Current Skills</label>
+                        <div class="options-inline">
+                            <label>
+                                <input type="checkbox" name="skills" value="HTML">
+                                HTML
+                            </label>
+                            <label>
+                                <input type="checkbox" name="skills" value="CSS">
+                                CSS
+                            </label>
+                            <label>
+                                <input type="checkbox" name="skills" value="JS">
+                                JavaScript
+                            </label>
+                            <label>
+                                <input type="checkbox" name="skills" value="ASP">
+                                ASP.NET
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="resume">Upload CV / Document</label>
+                        <input type="file" id="resume" name="resume" class="file-input">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">Students Notes</label>
+                        <textarea id="notes" name="notes" rows="3"
+                                  placeholder="Enter any additional notes or comments"></textarea>
+                    </div>
+
+                    <div class="button-group">
+                        <input type="submit" value="Register" class="btn btn-submit">
+                        <input type="reset" value="Reset" class="btn btn-reset">
+                    </div>
                 </form>
             </div>
         </main>
         <footer>
-            <p style="color: #FAF9F6;">&copy; 2024 Register Page. All rights reserved.</p>
+            <p style="color: #FAF9F6;">&copy; 2024 Training Center. All rights reserved.</p>
         </footer>
     </body>
 
