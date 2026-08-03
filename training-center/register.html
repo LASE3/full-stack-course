@@ -1,73 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Register Page</title>
-<link rel="stylesheet"
-      href="C:\Users\nijim\Desktop\full-stack-course\training-center\css\register.css">
-<body>
-    <header>
-        <div class="header-container">
-            <div class="header-left"></div>
-            <div class="header-center">
-                <h1>Register Page</h1>
-                <nav>
-                    <ul class="list-style">
-                        <li class="list-style-item">
-                            <a href="courses.html">Courses</a>
-                        </li>
-                        <li class="list-style-item">
-                            <a href="index.html">Home</a>
-                        </li>
-                        <li class="list-style-item">
-                            <a href="schedule.html">Schedule</a>
-                        </li>
-                    </ul>
-                </nav>
-            </div>
-            <div class="header-right">
-                <div class="profile-image">
-                    <img src="C:\Users\nijim\Desktop\full-stack-course\training-center\images\profile_image.jpg"
-                         alt="Profile">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Page</title>
+    <link rel="stylesheet"
+          href="C:\Users\nijim\Desktop\full-stack-course\training-center\css\register.css">
+    <body>
+        <header>
+            <div class="header-container">
+                <div class="header-left">
+                    <h1>Register Page</h1>
+                </div>
+                <div>
+                    <nav class="header-center">
+                        <ul class="list-style">
+                            <li class="list-style-item">
+                                <a href="courses.html">Courses</a>
+                            </li>
+                            <li class="list-style-item">
+                                <a href="index.html">Home</a>
+                            </li>
+                            <li class="list-style-item">
+                                <a href="schedule.html">Schedule</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="header-right">
+                    <div class="profile-image">
+                        <img src="C:\Users\nijim\Desktop\full-stack-course\training-center\images\profile_image.jpg"
+                             alt="Profile">
+                    </div>
                 </div>
             </div>
-        </div>
-    </header>
-    <main>
-        <p>Fill out the necessary information to continue.</p>
-        <div class="form-container">
-            <form action="Register" method="POST">
-                <label for="Firstname">Name:</label>
-                <input type="text" id="Firstname" name="Firstname" placeholder="Enter your first name" required>
-                <label for="LastName" id="LastName">Last Name:</label>
-                <input type="text" id="LastName" name="LastName" placeholder="Enter your last name" required>
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email" placeholder="Enter your email" required
-                       pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" title="Please enter a valid email address">
-                <label for="password">Password:</label>
-                <input type="password" id="password" name="password" placeholder="Create a password" required
-                       pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
-                       title="Must contain at least one number and one uppercase and lowercase letter, and at least 8 or more characters">
-                <label for="Phone Number" id="Phone Number">Phone Number:</label>
-                <input type="tel" id="Phone Number" name="Phone Number" placeholder="Enter your phone number"
-                       required
-                       pattern="07[789][0-9]{10}" title="Please enter a valid 10-digit phone number">
-                <label for="National" id="National">National ID:</label>
-                <input type="text" id="National" name="National" placeholder="Enter your National ID" required
-                       pattern="[0-9]{10}" title="Please enter a valid 10-digit National ID">
-                <input type="submit" value="Submit" class="btn btn-primary">
-                <input type="reset" value="Cancel" class="btn btn-primary">
-                <br>
-                <label for="checkbox">Remember me</label>
-                <input type="checkbox" id="checkbox" name="checkbox">
-            </form>
-        </div>
-    </main>
-    <footer>
-        <p>&copy; 2024 Register Page. All rights reserved.</p>
-    </footer>
-</body>
+        </header>
+        <main>
+            <p>Fill out the necessary information to continue.</p>
+            <div class="form-container">
+                <form action="Register" method="POST">
+                    <label for="Firstname">Name:</label>
+                    <input type="text" id="Firstname" name="Firstname" placeholder="Enter your first name" required>
+                    <label for="LastName" id="LastName">Last Name:</label>
+                    <input type="text" id="LastName" name="LastName" placeholder="Enter your last name" required>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required
+                           pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" title="Please enter a valid email address">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" placeholder="Create a password" required
+                           pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+                           title="Must contain at least one number and one uppercase and lowercase letter, and at least 8 or more characters">
+                    <label for="Phone Number" id="Phone Number">Phone Number:</label>
+                    <input type="tel" id="Phone Number" name="Phone Number" placeholder="Enter your phone number"
+                           required
+                           pattern="07[789][0-9]{10}" title="Please enter a valid 10-digit phone number">
+                    <label for="National" id="National">National ID:</label>
+                    <input type="text" id="National" name="National" placeholder="Enter your National ID" required
+                           pattern="[0-9]{10}" title="Please enter a valid 10-digit National ID">
+                    <input type="submit" value="Submit" class="btn btn-primary">
+                    <input type="reset" value="Cancel" class="btn btn-primary">
+                    <br>
+                    <label for="checkbox">Remember me</label>
+                    <input type="checkbox" id="checkbox" name="checkbox">
+                </form>
+            </div>
+        </main>
+        <footer>
+            <p style="color: #FAF9F6;">&copy; 2024 Register Page. All rights reserved.</p>
+        </footer>
+    </body>
 
 </html>
