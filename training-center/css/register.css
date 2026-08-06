@@ -188,8 +188,6 @@ main {
     color: #333;
 }
 
-/* Radios and checkboxes now pick up the site's navy accent instead of the
-   default browser blue, and are sized to match the rest of the form. */
 .form-container input[type="radio"],
 .form-container input[type="checkbox"] {
     width: 16px;
